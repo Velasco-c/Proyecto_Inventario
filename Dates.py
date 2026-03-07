@@ -3,14 +3,15 @@ Products = [
 
 ]
 def Read_Json(Name_archivo):
-    with open(Name_archivo,"r") as file:
-        date = json.load(file)
-        return date
+    try:
+        with open(Name_archivo,"r") as file:
+            return json.load(file)
+    except FileNotFoundError:
+        return []
     
 def Write_Json(Name_archivo,contenido):
     with open(Name_archivo,"w") as file:
-        date = json.dumps(Name_archivo,contenido,ensure_ascii=False)
-        return date
+        json.dump(contenido, file, ensure_ascii=False, indent=4)
     
 def load_data(Name_archivo):
     Products.clear()

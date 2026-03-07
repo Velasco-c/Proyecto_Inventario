@@ -1,0 +1,20 @@
+from utilities import menu_Principal
+from Fuctions import Add_Products
+data = "Products.json"
+while True:
+    op = menu_Principal()
+    if op == 6:
+        print("Saliendo....... ")
+        break
+    elif op == 1:
+        Add_Products(data)
+    elif op == 2:
+        pass
+    elif op == 3:
+        pass
+    elif op == 4:
+        pass
+    elif op == 5:
+        pass
+    else:
+        print("Opcion no valida")
