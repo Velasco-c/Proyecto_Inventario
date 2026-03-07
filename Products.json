@@ -1,1 +1,14 @@
-[]
+[
+    {
+        "Producto": "avocado",
+        "Cantidad": 5,
+        "Precio_Unit": 10.0,
+        "Total": 50.0
+    },
+    {
+        "Producto": "Banana",
+        "Cantidad": 10,
+        "Precio_Unit": 2.0,
+        "Total": 20.0
+    }
+]

@@ -42,3 +42,21 @@ def Add_Products(data):
         Continue = input("¿Desea agregar otro producto? (s/n): ").lower()
         if Continue != 's':
             break
+
+def Look_inventary(data):
+    load_data(data)
+    print("\n" + "="*65)
+    print(f"{'Producto':<15} | {'Cant':<6} | {'Unitario':<10} | {'Total':<12}")
+    print("-" * 65)
+    total_general = 0
+    for p in Products:
+        nombre = p["Producto"]
+        cant = p["Cantidad"]
+        unit = p["Precio_Unit"]
+        total = p["Total"]
+        
+        total_general += total
+        print(f"{nombre:<15} | {cant:<6} | {unit:<10.2f} | {total:<12.2f}")
+    print("-" * 65)
+    print(f"{'TOTAL GENERAL:':>36} $ {total_general:>12.2f}")
+    print("="*65 + "\n")
