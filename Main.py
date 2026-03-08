@@ -1,5 +1,5 @@
 from utilities import menu_Principal
-from Fuctions import Add_Products,Look_inventary
+from Fuctions import Add_Products,Look_inventary,update_amount
 data = "Products.json"
 while True:
     op = menu_Principal()
@@ -11,7 +11,7 @@ while True:
     elif op == 2:
         Look_inventary(data)
     elif op == 3:
-        pass
+        update_amount(data)
     elif op == 4:
         pass
     elif op == 5:

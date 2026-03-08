@@ -19,7 +19,6 @@ def decimal(Message):
 
 def Add_Products(data):
     load_data(data)
-
     while True:
         separador()
         Amount = whole("Ingrese la cantidad de productos que desea agregar: ")
@@ -53,10 +52,26 @@ def Look_inventary(data):
         nombre = p["Producto"]
         cant = p["Cantidad"]
         unit = p["Precio_Unit"]
-        total = p["Total"]
-        
+        total = cant * unit
         total_general += total
         print(f"{nombre:<15} | {cant:<6} | {unit:<10.2f} | {total:<12.2f}")
     print("-" * 65)
     print(f"{'TOTAL GENERAL:':>36} $ {total_general:>12.2f}")
     print("="*65 + "\n")
+
+def update_amount(data):
+    load_data(data)
+    name_Verificate = input("Ingrese el nombre del producto que desea editar la cantidad: ").strip()
+    for p in Products:
+        if p.get("Producto").lower() == name_Verificate.lower():
+            print("\n" + "="*40)
+            print(f"{'Producto':<15} | {'Cant':<10}")
+            print("-"*40)
+            print(f"{p['Producto']:<15} | {p['Cantidad']:<10}")
+            print("="*40 + "\n")
+            New_Amount = whole("Ingrese la nueva cantidad: ")
+            p["Cantidad"] = New_Amount
+            save_data(data)
+            print("Cantidad actualizada correctamente")
+            return
+    print("No existe ningún producto con ese nombre")
