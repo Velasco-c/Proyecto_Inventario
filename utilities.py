@@ -13,11 +13,10 @@ def menu_Principal():
     menu = """
         Sistema de inventario
     1 -- sirve para agregar producto
-    2 -- sirve para listar productos
+    2 -- sirve para listar productos y ver total
     3 -- sirve para actualizar cantidad
     4 -- sirve para eliminar un producto
-    5 -- sirve para calcular valor total del inventario
-    6 -- sirve para salir
+    5 -- sirve para salir
     """
     separador()
     print(menu)

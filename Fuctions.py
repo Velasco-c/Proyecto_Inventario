@@ -58,6 +58,9 @@ def Look_inventary(data):
     print("-" * 65)
     print(f"{'TOTAL GENERAL:':>36} $ {total_general:>12.2f}")
     print("="*65 + "\n")
+    if not Products:
+        print("No hay productos en el inventario")
+    return
 
 def update_amount(data):
     load_data(data)
@@ -75,3 +78,14 @@ def update_amount(data):
             print("Cantidad actualizada correctamente")
             return
     print("No existe ningún producto con ese nombre")
+    
+def Delete(data):
+    load_data(data)
+    name = input("Ingrese el nombre del producto a eliminar: ").strip().lower()
+    for p in Products:
+        if p.get("Producto").lower() == name:
+            Products.remove(p)
+            save_data(data)
+            print("Producto eliminado correctamente")
+            return
+    print("Producto no encontrado")

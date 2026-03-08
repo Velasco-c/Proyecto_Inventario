@@ -1,9 +1,9 @@
 from utilities import menu_Principal
-from Fuctions import Add_Products,Look_inventary,update_amount
+from Fuctions import Add_Products,Look_inventary,update_amount,Delete
 data = "Products.json"
 while True:
     op = menu_Principal()
-    if op == 6:
+    if op == 5:
         print("Saliendo....... ")
         break
     elif op == 1:
@@ -13,8 +13,6 @@ while True:
     elif op == 3:
         update_amount(data)
     elif op == 4:
-        pass
-    elif op == 5:
-        pass
+        Delete(data)
     else:
         print("Opcion no valida")

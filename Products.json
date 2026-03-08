@@ -1,14 +1,14 @@
 [
     {
         "Producto": "avocado",
-        "Cantidad": 5,
+        "Cantidad": 10,
         "Precio_Unit": 10.0,
         "Total": 50.0
     },
     {
-        "Producto": "Banana",
+        "Producto": "banana",
         "Cantidad": 20,
-        "Precio_Unit": 2.0,
-        "Total": 20.0
+        "Precio_Unit": 3.0,
+        "Total": 60.0
     }
 ]
